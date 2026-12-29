@@ -21,8 +21,6 @@
 
 ## 🌐 Akses dan Menjalankan Aplikasi
 Akses WORDLY secara online melalui browser di laptop maupun HP.
-  <img src="https://img.shields.io/badge/Buka-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white">
-  <img src="https://img.shields.io/badge/WORDLY-Starter%20Project-orange?style=for-the-badge">
 
 https://WORDLY.my.id
 
@@ -31,9 +29,6 @@ https://WORDLY.my.id
 
 Jalankan aplikasi melalui komputer Windows setelah seluruh kebutuhan instalasi dan konfigurasi selesai.
 
-> **Catatan:** Berdasarkan dokumentasi project, WORDLY bukan APK Android. Aplikasi desktop memerlukan Python 3.11, XAMPP (Apache dan MySQL), serta koneksi internet untuk layanan audio neural TTS.
-
----
 
 ## ✨ Fitur Unggulan
 
