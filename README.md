@@ -20,7 +20,10 @@
 ---
 
 ## 🌐 Akses dan Menjalankan Aplikasi
+Akses WORDLY secara online melalui browser di laptop maupun HP.
 
+
+https://WORDLY.my.id
 
 
 ### 💻 Aplikasi Desktop Windows
