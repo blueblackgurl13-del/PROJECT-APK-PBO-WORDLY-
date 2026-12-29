@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WORDLY</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+    <section class="screen splash active" id="splash" aria-label="WORDLY sedang dimuat">
+      <img class="splash-art" src="../assets/backgrounds/wordly-loading-background.png"
+           alt="Dunia petualangan WORDLY dengan maskot rubah" draggable="false">
+      <div class="loading-overlay" aria-live="polite">
+        <div class="loading-bar" role="progressbar" aria-label="Loading WORDLY"
+             aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="loading-fill" id="loading-fill"></div>
+          <span class="loading-percent" id="loading-percent">0%</span>
+        </div>
+        <div class="loading-message">Memuat WORDLY<span class="loading-ellipsis">...</span></div>
+        <div class="loading-dots" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen app-language-screen" id="app-language">
+      <div class="language-scene">
+        <div class="language-cloud cloud-one"></div>
+        <div class="language-cloud cloud-two"></div>
+        <div class="language-panel">
+          <div class="language-brand">
+            <img src="../assets/logo/wordly-logo.png" alt="Logo resmi WORDLY">
+          </div>
+          <p class="language-eyebrow" data-i18n="languageKicker">WELCOME TO YOUR ADVENTURE</p>
+          <h1 id="language-title">Choose App Language</h1>
+          <p class="language-subtitle" id="language-subtitle">Pilih bahasa untuk tampilan aplikasi</p>
+
+          <div class="interface-language-grid" id="interface-languages" role="group" aria-label="Pilih bahasa aplikasi">
+            <button class="interface-language-option selected" type="button" data-code="id" aria-pressed="true">
+              <img class="language-flag" src="../assets/flags/id.png" alt="Bendera Indonesia"><span class="language-name">Bahasa Indonesia</span><span class="language-check">✓</span>
+            </button>
+            <button class="interface-language-option" type="button" data-code="en" aria-pressed="false">
+              <img class="language-flag" src="../assets/flags/en.png" alt="Bendera Inggris"><span class="language-name">English</span><span class="language-check">✓</span>
+            </button>
+            <button class="interface-language-option" type="button" data-code="ko" aria-pressed="false">
+              <img class="language-flag" src="../assets/flags/ko.png" alt="Bendera Korea Selatan"><span class="language-name">한국어 <small>Korean</small></span><span class="language-check">✓</span>
+            </button>
+            <button class="interface-language-option" type="button" data-code="ja" aria-pressed="false">
+              <img class="language-flag" src="../assets/flags/ja.png" alt="Bendera Jepang"><span class="language-name">日本語 <small>Japanese</small></span><span class="language-check">✓</span>
+            </button>
+            <button class="interface-language-option" type="button" data-code="zh" aria-pressed="false">
+              <img class="language-flag" src="../assets/flags/zh.png" alt="Bendera China"><span class="language-name">中文 <small>Chinese</small></span><span class="language-check">✓</span>
+            </button>
+            <button class="interface-language-option" type="button" data-code="es" aria-pressed="false">
+              <img class="language-flag" src="../assets/flags/es.png" alt="Bendera Spanyol"><span class="language-name">Español <small>Spanish</small></span><span class="language-check">✓</span>
+            </button>
+            <button class="interface-language-option" type="button" data-code="fr" aria-pressed="false">
+              <img class="language-flag" src="../assets/flags/fr.png" alt="Bendera Prancis"><span class="language-name">Français <small>French</small></span><span class="language-check">✓</span>
+            </button>
+            <button class="interface-language-option" type="button" data-code="de" aria-pressed="false">
+              <img class="language-flag" src="../assets/flags/de.png" alt="Bendera Jerman"><span class="language-name">Deutsch <small>German</small></span><span class="language-check">✓</span>
+            </button>
+          </div>
+
+          <button class="language-continue" id="continue-language" type="button">
+            <span id="continue-language-label">Lanjutkan</span><span class="continue-arrow">→</span>
+          </button>
+          <p class="language-footnote" id="language-footnote">Kamu bisa mengubahnya lagi kapan saja melalui Settings.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen welcome-screen" id="welcome" aria-label="Welcome to WORDLY">
+      <div class="welcome-copy" aria-live="polite">
+        <h1 data-i18n="welcomeTitle">Welcome to WORDLY!</h1>
+        <p data-i18n="welcomeTagline">Explore languages and learn in a fun, interactive way!</p>
+      </div>
+      <div class="welcome-actions" aria-label="Pilihan akun WORDLY">
+        <button class="welcome-action welcome-login" type="button" data-go="auth" data-i18n="loginButton">Log in</button>
+        <button class="welcome-action welcome-signup" type="button" data-auth-open="signup" data-i18n="signupButton">Sign up</button>
+      </div>
+    </section>
+
+    <section class="screen auth-screen" id="auth">
+      <div class="auth-shell" id="auth-shell">
+        <div class="auth-form-side">
+          <div class="auth-form auth-sign-in">
+            <section class="auth-login-hero" aria-label="Maskot WORDLY menyambut pengguna">
+              <span class="hero-sky-glow" aria-hidden="true"></span>
+              <span class="hero-breeze hero-breeze-one" aria-hidden="true"></span>
+              <span class="hero-breeze hero-breeze-two" aria-hidden="true"></span>
+              <span class="hero-cloud hero-cloud-left" aria-hidden="true"></span>
+              <span class="hero-cloud hero-cloud-right" aria-hidden="true"></span>
+              <span class="hero-palm hero-palm-left" aria-hidden="true">🌴</span>
+              <span class="hero-palm hero-palm-right" aria-hidden="true">🌴</span>
+              <span class="hero-spark hero-spark-one" aria-hidden="true">✦</span>
+              <span class="hero-spark hero-spark-two" aria-hidden="true">✧</span>
+              <img class="auth-mascot auth-login-mascot" src="../assets/characters/wordly-fox-wave.gif" alt="Maskot rubah WORDLY sedang melambaikan tangan">
+              <span class="hero-wave hero-wave-back" aria-hidden="true"></span>
+              <span class="hero-wave hero-wave-front" aria-hidden="true"></span>
+              <div class="auth-login-title-panel">
+                <p class="auth-kicker" data-i18n="welcomeBack">WELCOME BACK, EXPLORER!</p>
+                <h1 data-i18n="loginTitle">Log in to your account</h1>
+              </div>
+            </section>
+            <p class="auth-subtitle" data-i18n="loginSubtitle">Continue your language-learning adventure.</p>
+
+            <form id="login-form" class="auth-fields">
+              <label class="auth-input-wrap">
+                <span class="auth-input-icon" aria-hidden="true">♙</span>
+                <input id="login-identity" type="text" placeholder="Email / NIM" data-i18n-placeholder="identityPlaceholder" autocomplete="username" required>
+              </label>
+              <label class="auth-input-wrap">
+                <span class="auth-input-icon" aria-hidden="true">♙</span>
+                <input id="login-password" type="password" placeholder="Password" data-i18n-placeholder="passwordPlaceholder" autocomplete="current-password" required>
+                <button class="auth-eye" type="button" data-toggle-password="login-password" aria-label="Show password" data-i18n-aria="showPassword">◉</button>
+              </label>
+
+              <div class="auth-options">
+                <label class="auth-remember"><input type="checkbox" id="remember-login"> <span data-i18n="rememberMe">Remember me</span></label>
+                <button class="auth-link" type="button" id="forgot-password" data-i18n="forgotPassword">Forgot password?</button>
+              </div>
+
+              <button class="auth-submit" type="submit" data-i18n="loginButton">Log in</button>
+              <div class="auth-feedback" id="login-feedback" role="status" aria-live="polite"></div>
+            </form>
+
+            <p class="auth-mobile-switch"><span data-i18n="noAccount">Don’t have an account?</span> <button type="button" data-auth-switch="signup" data-i18n="signupNow">Sign up now</button></p>
+            <button class="auth-back" type="button" data-go="welcome" data-i18n="backWelcome">← Back to Welcome</button>
+          </div>
+
+          <div class="auth-form auth-sign-up">
+            <img class="auth-mascot" src="../assets/logo/wordly-logo.png" alt="Maskot WORDLY">
+            <p class="auth-kicker" data-i18n="signupKicker">YOUR ADVENTURE STARTS HERE!</p>
+            <h1 data-i18n="signupTitle">Create your WORDLY account</h1>
+            <p class="auth-subtitle" data-i18n="signupSubtitle">Sign up and start your learning adventure.</p>
+
+            <form id="signup-form" class="auth-fields">
+              <label class="auth-input-wrap">
+                <span class="auth-input-icon" aria-hidden="true">♙</span>
+                <input type="text" id="signup-name" placeholder="Full name" data-i18n-placeholder="fullName" autocomplete="name" required>
+              </label>
+              <label class="auth-input-wrap">
+                <span class="auth-input-icon" aria-hidden="true">✉</span>
+                <input type="email" id="signup-identity" placeholder="Email address" data-i18n-placeholder="emailAddress" autocomplete="email" required>
+              </label>
+              <label class="auth-input-wrap">
+                <span class="auth-input-icon" aria-hidden="true">#</span>
+                <input type="text" id="signup-nim" placeholder="Student ID (optional)" data-i18n-placeholder="studentId" autocomplete="off">
+              </label>
+              <label class="auth-input-wrap">
+                <span class="auth-input-icon" aria-hidden="true">♙</span>
+                <input type="password" id="signup-password" placeholder="Create password" data-i18n-placeholder="createPassword" autocomplete="new-password" required minlength="6">
+                <button class="auth-eye" type="button" data-toggle-password="signup-password" aria-label="Tampilkan password">◉</button>
+              </label>
+              <label class="auth-input-wrap">
+                <span class="auth-input-icon" aria-hidden="true">♙</span>
+                <input type="password" id="signup-confirm" placeholder="Confirm password" data-i18n-placeholder="confirmPassword" autocomplete="new-password" required minlength="6">
+                <button class="auth-eye" type="button" data-toggle-password="signup-confirm" aria-label="Tampilkan password">◉</button>
+              </label>
+
+              <label class="auth-remember auth-terms"><input type="checkbox" id="signup-terms" required> <span data-i18n="termsAgree">I agree to WORDLY’s terms</span></label>
+              <button class="auth-submit" type="submit" data-i18n="signupButton">Sign up</button>
+              <div class="auth-feedback" id="signup-feedback" role="status" aria-live="polite"></div>
+            </form>
+
+            <p class="auth-mobile-switch"><span data-i18n="haveAccount">Already have an account?</span> <button type="button" data-auth-switch="login" data-i18n="loginNow">Log in now</button></p>
+            <button class="auth-back" type="button" data-go="welcome" data-i18n="backWelcome">← Back to Welcome</button>
+          </div>
+        </div>
+
+        <div class="auth-overlay-wrap">
+          <div class="auth-overlay">
+            <div class="auth-overlay-panel auth-overlay-login">
+              <img src="../assets/logo/wordly-logo.png" alt="" class="auth-overlay-logo">
+              <h2 data-i18n="overlayLoginTitle">Nice to see you again!</h2>
+              <p data-i18n="overlayLoginText">Log in and continue exploring the world of languages with WORDLY.</p>
+              <button class="auth-outline-button" type="button" data-auth-switch="signup" data-i18n="overlaySignupButton">Don’t have an account? Sign up</button>
+            </div>
+            <div class="auth-overlay-panel auth-overlay-signup">
+              <img src="../assets/logo/wordly-logo.png" alt="" class="auth-overlay-logo">
+              <h2 data-i18n="overlaySignupTitle">A new adventure awaits!</h2>
+              <p data-i18n="overlaySignupText">Create a WORDLY account and start learning languages in a fun, interactive way.</p>
+              <button class="auth-outline-button" type="button" data-auth-switch="login" data-i18n="overlayLoginButton">Already have an account? Log in</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen learning-language-screen" id="learning-language" aria-label="Pilih bahasa yang ingin dipelajari">
+      <div class="learning-language-backdrop" aria-hidden="true"></div>
+      <div class="learning-language-content">
+        <header class="learning-language-heading">
+          <p class="learning-eyebrow">WORDLY LANGUAGE ADVENTURE</p>
+          <h1>Pilih Bahasa yang Ingin Dipelajari</h1>
+          <p>Tersedia 20 bahasa dari seluruh dunia</p>
+        </header>
+
+        <label class="learning-search-wrap" for="language-search">
+          <span aria-hidden="true">⌕</span>
+          <input class="learning-search" id="language-search" type="search"
+                 placeholder="Cari bahasa..." autocomplete="off">
+          <button class="clear-language-search" id="clear-language-search" type="button" aria-label="Hapus pencarian">×</button>
+        </label>
+
+        <div class="learning-language-grid" id="learning-languages" role="listbox"
+             aria-label="Daftar 20 bahasa"></div>
+        <p class="learning-selection-note" id="learning-selection-note" aria-live="polite">
+          Bahasa dipilih: <strong>English</strong>
+        </p>
+        <footer class="learning-language-actions">
+          <button class="learning-back-button" id="back-from-language" type="button">← Kembali</button>
+          <button class="learning-start-button" id="start-learning" type="button">
+            Mulai Belajar <span aria-hidden="true">→</span>
+          </button>
+        </footer>
+      </div>
+    </section>
+
+    <section class="screen dashboard wordly-dashboard" id="dashboard">
+      <aside class="wd-sidebar">
+        <div class="wd-brand">
+          <img src="../assets/logo/wordly-logo.png" alt="WORDLY logo">
+          <div><strong>WORDLY</strong><small>Learn • Play • Practice • Speak</small></div>
+        </div>
+        <nav class="wd-nav" aria-label="Navigasi utama">
+          <button class="wd-nav-item active" data-view="Home"><span class="wd-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span>Home</button>
+          <button class="wd-nav-item" data-view="Learn"><span class="wd-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 5.5v13A2.5 2.5 0 0 1 6.5 16H20"/></svg></span>Learn</button>
+          <button class="wd-nav-item" data-view="Play"><span class="wd-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h13A2.5 2.5 0 0 1 21 7.5v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 15.5z"/><path d="M8 9v6m-3-3h6m6-2h.01M17 14h.01"/></svg></span>Play</button>
+          <button class="wd-nav-item" data-view="World"><span class="wd-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>World</button>
+          <button class="wd-nav-item" data-view="AI Buddy"><span class="wd-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5h14a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-5l-4 3v-3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg></span>AI Buddy</button>
+          <button class="wd-nav-item" data-view="Music"><span class="wd-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>Music</button>
+          <button class="wd-nav-item" data-view="Progress"><span class="wd-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 16v-4m5 4V8m5 8v-6"/></svg></span>Progress</button>
+<button class="wd-nav-item" data-view="Profile"><span class="wd-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></span>Profile</button>
+        </nav>
+        <div class="wd-profile">
+          <button class="wd-avatar-trigger" id="wd-avatar-trigger" title="Ganti foto profil" aria-label="Ganti foto profil">
+            <img id="wd-sidebar-avatar" src="../assets/characters/wordly-fox-wave.gif" alt="Foto profil">
+            <span class="wd-avatar-camera">✎</span>
+          </button>
+          <div class="wd-profile-meta"><strong id="wd-profile-name">Explorer</strong><small id="wd-profile-level">Level 1</small></div>
+          <button id="wd-settings" class="wd-profile-action settings-action" title="Pengaturan" aria-label="Pengaturan"><svg viewBox="0 0 24 24"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/><path d="m19.4 15 .1.1 1.2.9-1.5 2.6-1.4-.6a7.8 7.8 0 0 1-1.5.9l-.2 1.5h-3l-.3-1.5a7.8 7.8 0 0 1-1.5-.9l-1.4.6-1.5-2.6 1.2-.9a7 7 0 0 1 0-1.8l-1.2-.9 1.5-2.6 1.4.6a7.8 7.8 0 0 1 1.5-.9l.3-1.5h3l.2 1.5a7.8 7.8 0 0 1 1.5.9l1.4-.6 1.5 2.6-1.2.9a7 7 0 0 1 0 1.8Z"/></svg></button>
+          <button id="logout-button" class="wd-profile-action logout-action" title="Keluar" aria-label="Keluar"><svg viewBox="0 0 24 24"><path d="M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5"/><path d="M14 8l5 4-5 4m5-4H9"/></svg></button>
+          <input id="wd-avatar-file" type="file" accept="image/*" hidden>
+        </div>
+      </aside>
+
+      <main class="wd-main"><button id="choose-learning-language" type="button" hidden>Pilih Bahasa</button>
+        <header class="wd-topbar"><span id="account-email" hidden></span>
+          <label class="wd-search"><span class="wd-search-symbol">⌕</span><input id="wd-global-search" placeholder="Search languages, lessons, or topics..." autocomplete="off"></label>
+          <div class="wd-top-actions">
+            <button class="wd-pill" id="wd-language-pill"><img id="wd-language-flag" src="../assets/flags/en.png" alt="English flag"><span id="wd-language-name">English</span><span>⌄</span></button>
+            <div class="wd-pill wd-stat-pill"><span class="wd-coin">🪙</span><strong id="wd-coins">750</strong></div>
+            <div class="wd-pill wd-stat-pill"><span class="wd-fire">🔥</span><strong id="wd-streak">12</strong></div>
+          </div>
+        </header>
+
+        <div class="wd-dashboard-grid">
+          <div class="wd-center-column">
+            <section class="wd-hero-card">
+              <div class="wd-hero-copy">
+                <p class="wd-eyebrow">YOUR LEARNING ADVENTURE</p>
+                <h1>Good morning,<br><span id="dashboard-greeting">Explorer!</span> <em>👋</em></h1>
+                <p>Continue your learning adventure today!</p>
+                <button class="wd-primary-button" id="wd-continue-learning">Continue Learning <span>→</span></button>
+              </div>
+            </section>
+
+            <section class="wd-section-block">
+              <div class="wd-section-heading"><h2>Continue Learning</h2><button class="wd-text-link" data-view="Learn">View all →</button></div>
+              <article class="wd-lesson-card">
+                <div class="wd-lesson-art"><img src="../assets/dashboard/lesson-castle.png" alt="Ilustrasi kastil dan taman"></div>
+                <div class="wd-lesson-info"><strong>Travel Basics</strong><small>Unit 2 · Lesson 3</small><div class="wd-progress-track"><span id="wd-lesson-progress"></span></div></div>
+                <strong class="wd-percent" id="wd-lesson-percent">60%</strong>
+                <button class="wd-start-button" id="wd-start-lesson"><span>▶</span> Start</button>
+              </article>
+            </section>
+
+            <section class="wd-section-block">
+              <div class="wd-section-heading"><h2>Quick Play</h2><span class="wd-section-caption">Choose your game</span></div>
+              <div class="wd-quick-grid">
+                <button class="wd-quick-card" data-game="Word Puzzle"><span class="wd-game-symbol" aria-hidden="true">▦</span><strong>Word Puzzle</strong></button>
+                <button class="wd-quick-card" data-game="Word Matching"><span class="wd-game-symbol" aria-hidden="true">✣</span><strong>Word Matching</strong></button>
+                <button class="wd-quick-card" data-game="Story Mode"><span class="wd-game-symbol" aria-hidden="true">▤</span><strong>Story Mode</strong></button>
+                <button class="wd-quick-card" data-game="Battle"><span class="wd-game-symbol" aria-hidden="true">⚔</span><strong>Battle</strong></button>
+              </div>
+            </section>
+
+            <section class="wd-section-block wd-path-block">
+              <div class="wd-section-heading"><h2>Learning Path</h2><button class="wd-text-link" data-view="Learn">Explore path →</button></div>
+              <div class="wd-learning-path" id="wd-learning-path" aria-label="Progres jalur belajar"></div>
+            </section>
+          </div>
+
+          <aside class="wd-right-column">
+            <section class="wd-widget wd-quest-widget">
+              <div class="wd-widget-title"><h2><span class="wd-section-icon quest-icon">✓</span> Daily Quest</h2></div>
+              <button class="wd-quest-row" data-quest="lesson"><i class="wd-quest-check">✓</i><span>Learn 1 lesson</span><b id="wd-quest-lesson">0/1</b></button>
+              <button class="wd-quest-row" data-quest="game"><i class="wd-quest-check"></i><span>Play a game</span><b id="wd-quest-game">0/1</b></button>
+              <button class="wd-quest-row" data-quest="speaking"><i class="wd-quest-check"></i><span>Practice speaking</span><b id="wd-quest-speaking">0/1</b></button>
+            </section>
+            <section class="wd-streak-widget"><span class="wd-streak-fire">🔥</span><div class="wd-streak-copy"><strong id="wd-streak-label">0 Days</strong><small>Streak belajar</small><div class="wd-streak-goal"><span id="wd-streak-goal-text">Target hari ini: 0/10 XP</span><div class="wd-streak-track"><i id="wd-streak-goal-fill"></i></div></div></div><span class="wd-calendar-art" aria-hidden="true">▦</span></section>
+            <section class="wd-widget wd-stats-widget">
+              <div class="wd-widget-title"><h2><span class="wd-section-icon stats-icon">▥</span> Learning Stats</h2><select id="wd-stats-range"><option value="week">This Week</option><option value="month">This Month</option></select></div>
+              <div class="wd-stats-content">
+                <div class="wd-chart" aria-label="Aktivitas belajar mingguan">
+                  <div class="wd-chart-y"><span>3</span><span>2</span><span>1</span><span>0</span></div>
+                  <div class="wd-bars">
+                    <div><i style="--bar:35%"></i><small>Mon</small></div><div><i style="--bar:48%"></i><small>Tue</small></div>
+                    <div><i style="--bar:72%"></i><small>Wed</small></div><div><i style="--bar:55%"></i><small>Thu</small></div>
+                    <div><i style="--bar:42%"></i><small>Fri</small></div><div><i style="--bar:70%"></i><small>Sat</small></div>
+                    <div><i style="--bar:88%"></i><small>Sun</small></div>
+                  </div>
+                </div>
+                <div class="wd-progress-ring"><strong id="wd-overall-progress">75%</strong><small>Progress</small></div>
+              </div>
+            </section>
+            <section class="wd-widget wd-achievement-widget">
+              <div class="wd-widget-title"><h2><span class="wd-section-icon trophy-icon">★</span> Achievements</h2><button class="wd-text-link" data-view="Progress">View All</button></div>
+              <div class="wd-badges">
+                <div title="First Star" class="wd-badge-star">★</div><div title="Book Lover" class="wd-badge-book">▤</div><div title="Streak Master" class="wd-badge-fire">♨</div><div title="Champion" class="wd-badge-crown">♛</div>
+              </div>
+            </section>
+          </aside>
+        </div>
+        <section class="wd-page-view" id="wd-page-view" hidden aria-live="polite"></section>\n        <div class="wd-toast" id="wd-toast" role="status" aria-live="polite"></div>
+        <div class="wd-search-results" id="wd-search-results" hidden></div>
+      </main>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

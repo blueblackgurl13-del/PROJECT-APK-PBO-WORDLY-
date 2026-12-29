@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/config.php'; header('Content-Type: text/html; charset=utf-8'); $t=$_GET['token']??''; if(!$t){http_response_code(400);exit('Token tidak valid.');}
+$q=$pdo->prepare('SELECT id,user_id FROM email_verifications WHERE token_hash=? AND expires_at>UTC_TIMESTAMP() AND used_at IS NULL');$q->execute([hash('sha256',$t)]);$r=$q->fetch();if(!$r){http_response_code(400);exit('Tautan verifikasi tidak valid atau kedaluwarsa.');}
+$pdo->prepare('UPDATE users SET email_verified=1 WHERE id=?')->execute([$r['user_id']]);$pdo->prepare('UPDATE email_verifications SET used_at=UTC_TIMESTAMP() WHERE id=?')->execute([$r['id']]);echo 'Email berhasil diverifikasi. Silakan kembali ke aplikasi WORDLY untuk login.';

@@ -1,0 +1,7 @@
+Logo resmi WORDLY: logo/wordly-logo.png
+Background sky concept: backgrounds/wordly-sky.png
+Warna utama: biru langit, putih, oranye, kuning.
+Maskot: rubah 3D dengan goggles, syal biru, dan tas ransel.
+
+Friends hero background: friends/friends-community-hero.png
+Profile hero background: profile/profile-journey-hero.png
