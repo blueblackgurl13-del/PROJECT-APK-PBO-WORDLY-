@@ -21,7 +21,8 @@
 
 ## 🌐 Akses dan Menjalankan Aplikasi
 Akses WORDLY secara online melalui browser di laptop maupun HP.
-
+  <img src="https://img.shields.io/badge/Buka-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white">
+  <img src="https://img.shields.io/badge/WORDLY-Starter%20Project-orange?style=for-the-badge">
 
 https://WORDLY.my.id
 
