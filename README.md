@@ -21,7 +21,7 @@
 
 ## 🌐 Akses dan Menjalankan Aplikasi
 
-WORDLY saat ini dijalankan sebagai **aplikasi desktop Windows** melalui launcher Python. Antarmuka aplikasi ditampilkan menggunakan Qt WebEngine dan membutuhkan backend lokal dari XAMPP.
+
 
 ### 💻 Aplikasi Desktop Windows
 
